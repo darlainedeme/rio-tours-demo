@@ -1,0 +1,31 @@
+// English, Português, Español, Français. Landscape photographs are illustrative.
+export const alt = {
+ car:['A cable car above the green slopes of Urca and the bay','Bondinho sobre as encostas verdes da Urca e a baía','Teleférico sobre las laderas verdes de Urca y la bahía','Téléphérique au-dessus des pentes boisées d’Urca et de la baie'],
+ bay:['Boats and Sugarloaf Mountain in Guanabara Bay','Barcos e Pão de Açúcar na Baía de Guanabara','Barcos y Pan de Azúcar en la bahía de Guanabara','Bateaux et Pain de Sucre dans la baie de Guanabara'],
+ light:['Evening light over the ridges of Rio','Luz do entardecer nas montanhas do Rio','Luz del atardecer en los montes de Río','Reliefs de Rio dans la lumière du soir'],
+ coast:['Dois Irmãos at sunset from Ipanema','Dois Irmãos ao pôr do sol em Ipanema','Atardecer en Ipanema con el Dois Irmãos al fondo','Coucher de soleil sur les Dois Irmãos depuis Ipanema'],
+ cristo:['Christ the Redeemer in the mist on Corcovado','Cristo Redentor entre a névoa no Corcovado','Cristo Redentor entre la bruma del Corcovado','Christ Rédempteur dans la brume du Corcovado'],
+ view:['Cable car approaching Sugarloaf','Bondinho a caminho do Pão de Açúcar','Teleférico llegando al Pan de Azúcar','Cabine à l’approche du Pain de Sucre'],
+ peak:['Forest beneath the statue on Corcovado','Floresta aos pés do Cristo Redentor','Bosque al pie del Cristo Redentor','Forêt au pied du Christ Rédempteur'],
+ tram:['Yellow Santa Teresa tram on the hillside','Bonde amarelo na ladeira de Santa Teresa','Tranvía amarillo en Santa Teresa','Tramway jaune sur les hauteurs de Santa Teresa'],
+ arches:['Tram crossing the Lapa aqueduct','Bonde passando sobre os Arcos da Lapa','Tranvía cruzando los Arcos de Lapa','Tramway sur les arches de Lapa'],
+ stairs:['Hand-set tiles on the Selarón Steps','Azulejos da Escadaria Selarón','Azulejos de la Escalera de Selarón','Carreaux de l’escalier Selarón'],
+ square:['Colourful umbrellas beside the water in Urca','Guarda-sóis à beira-mar na Urca','Sombrillas junto al agua en Urca','Parasols au bord de l’eau à Urca'],
+ vermelha:['Late sunlight above Praia Vermelha','Luz da tarde sobre a Praia Vermelha','Luz de la tarde sobre Praia Vermelha','Lumière du soir sur Praia Vermelha'],
+ mureta:['Small boats seen from the Urca seawall','Barcos vistos da Mureta da Urca','Barcos vistos desde la Mureta da Urca','Bateaux vus depuis la Mureta da Urca'],
+ dome:['The glass dome inside the CCBB cultural centre','Cúpula de vidro no Centro Cultural Banco do Brasil','Cúpula de vidrio del Centro Cultural Banco do Brasil','Verrière du Centro Cultural Banco do Brasil'],
+ street:['Façades along Rua Primeiro de Março','Fachadas na Rua Primeiro de Março','Fachadas de la Rua Primeiro de Março','Façades de la Rua Primeiro de Março'],
+ centro:['Shoppers among the old buildings of Centro','Movimento entre os sobrados do Centro','Gente de compras en el centro histórico','Rue commerçante du centre historique'],
+ palms:['Rows of palms in Rio’s botanical garden','Aleia de palmeiras do Jardim Botânico do Rio','Palmeras del Jardín Botánico de Río','Allée de palmiers du Jardin botanique de Rio'],
+ lagoa:['Mountains across Lagoa Rodrigo de Freitas','Montanhas vistas da Lagoa Rodrigo de Freitas','Montañas al otro lado de la Lagoa Rodrigo de Freitas','Montagnes au bord de la Lagoa Rodrigo de Freitas'],
+ row:['Rowers on the lagoon in golden light','Remadores na Lagoa sob a luz dourada','Remeros en la laguna bajo la luz dorada','Rameurs sur la lagune dans la lumière dorée'],
+ beach:['Beachgoers on the sand at Ipanema','Banhistas na areia de Ipanema','Bañistas en la playa de Ipanema','Baigneurs sur la plage d’Ipanema'],
+ rocks:['Arpoador rocks and the curve of Ipanema beach','Pedra do Arpoador e a curva de Ipanema','Rocas de Arpoador y curva de Ipanema','Rocher d’Arpoador et courbe de la plage d’Ipanema'],
+ game:['Silhouettes playing ball on Ipanema beach','Silhuetas jogando bola em Ipanema','Siluetas jugando a la pelota en Ipanema','Silhouettes jouant au ballon à Ipanema'],
+ window:['Painted shutters in Santa Teresa','Venezianas pintadas em Santa Teresa','Contraventanas pintadas en Santa Teresa','Volets peints à Santa Teresa'],
+ skyline:['Rio from the Dona Marta lookout','Rio visto do Mirante Dona Marta','Río desde el mirador Dona Marta','Rio depuis le belvédère Dona Marta'],
+ shore:['Surfboards lined up by the sea','Pranchas de surfe à beira-mar','Tablas de surf junto al mar','Planches de surf au bord de l’eau'],
+ sunset:['Dois Irmãos at dusk, from Ernani’s tour account','Dois Irmãos ao entardecer, do perfil de passeios do Ernani','Dois Irmãos al atardecer, del perfil de Ernani','Dois Irmãos au crépuscule, sur le compte d’Ernani'],
+ portrait:['Ernani Rocha Queiroz with Sugarloaf behind him','Ernani Rocha Queiroz com o Pão de Açúcar ao fundo','Ernani Rocha Queiroz con el Pan de Azúcar al fondo','Ernani Rocha Queiroz devant le Pain de Sucre']
+}
+
