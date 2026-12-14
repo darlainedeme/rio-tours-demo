@@ -24,13 +24,10 @@ export const photo = (key,size) => base+'photos/'+key+'-'+size+'.webp'
 export const pathFor = (lang,tour) => home(lang)+(tour?({en:'tours',pt:'roteiros',es:'rutas',fr:'balades'}[lang]+'/'+tour.slug+'/'):'')
 export const slides = [['car','Pão de Açúcar'],['bay','Baía de Guanabara'],['coast','Ipanema'],['light','Rio de Janeiro']]
 export const routes = [
-  {slug:'corcovado-urca', pictures:['cristo','view','peak'], area:'Cosme Velho · Corcovado · Urca',hours:7,level:1,tags:[0,3,8],official:'https://www.tremdocorcovado.rio/institucional/informacoes-uteis'},
+  {slug:'corcovado-urca', pictures:['cristo','view','peak'], area:'Cosme Velho · Corcovado · Urca',hours:7,level:1,tags:[0,3,8],official:'https://parquenacionaldatijuca.rio/como-visitar-o-corcovado/'},
   {slug:'santa-teresa-lapa', pictures:['tram','arches','stairs'],area:'Santa Teresa · Lapa',hours:4,level:2,tags:[1,5,7,8,11],official:'https://www.rj.gov.br/bondesdesantateresa/'},
   {slug:'praia-vermelha-urca',pictures:['square','vermelha','mureta'],area:'Praia Vermelha · Mureta da Urca',hours:2.5,level:0,tags:[1,2,3,4,11],official:'https://riotur.rio/que_fazer/pista-claudio-coutinho/'},
   {slug:'centro',pictures:['dome','street','centro'],area:'Praça XV · Rua do Ouvidor · CCBB',hours:3,level:0,tags:[2,5,7,11],official:'https://ccbb.com.br/rio-de-janeiro/normas-de-visitacao/'},
   {slug:'jardim-botanico-lagoa',pictures:['palms','lagoa','row'],area:'Jardim Botânico · Lagoa',hours:3.5,level:1,tags:[3,8,11],official:'https://www.gov.br/jbrj/pt-br/acesso-a-informacao/perguntas-frequentes'},
   {slug:'ipanema-arpoador',pictures:['sunset','rocks','game'],area:'Ipanema · Arpoador',hours:2,level:0,tags:[1,4,8],official:'https://riotur.rio/que_fazer/ipanema/'}
 ]
-
-
-
